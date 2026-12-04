@@ -79,3 +79,5 @@ def main():
     print(f"\n{desc}\n")
 
 
+if __name__ == "__main__":
+    main()
